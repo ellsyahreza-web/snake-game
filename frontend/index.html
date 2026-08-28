@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 SNAKE</h1>
+            <div class="score-display">Score: <span id="current-score">0</span></div>
+        </header>
+
+        <div class="game-area">
+            <!-- Canvas -->
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                
+                <!-- Game Over Overlay -->
+                <div id="game-over" class="hidden overlay">
+                    <h2>GAME OVER</h2>
+                    <p>Score: <span id="final-score">0</span></p>
+                    
+                    <div class="submit-score">
+                        <input type="text" id="player-name" placeholder="Enter Name" maxlength="15">
+                        <button id="submit-btn">Save Score</button>
+                    </div>
+                    
+                    <p class="restart-hint">Press SPACE to Restart</p>
+                </div>
+
+                <!-- Start Overlay -->
+                <div id="start-screen" class="overlay">
+                    <h2>SNAKE</h2>
+                    <p>Press SPACE to Start</p>
+                    <p class="small">Use Arrow Keys to Move</p>
+                </div>
+            </div>
+
+            <!-- Leaderboard -->
+            <div class="leaderboard-panel">
+                <h3>🏆 TOP SCORES</h3>
+                <ul id="leaderboard-list">
+                    <li>Loading...</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
